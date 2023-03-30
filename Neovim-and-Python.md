@@ -1,6 +1,8 @@
-Getting Neovim to work with python requires the use of `pyenv-virtualenv`. 
+Getting Neovim to work with python requires some clever uses of pyenv and virtual environments. 
 
-An example workflow: 
+The [python.lua](https://github.com/mattstruble/dotfiles/blob/master/nvim/.config/nvim/lua/mestruble/lang/python.lua) will do try its best to autodetect the virtual environment using poetry, pipenv, pdm, or finding a local `.venv` file. 
+
+Should auto-detect fail, then the below outlines a workflow using `pyenv-virtualenv`: 
 
 ```
 pyenv install <PYTHON_VERSION>
